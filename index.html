@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="./src/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>flash-cards</title>
+  </head>
+  <body>
+
+    <div class="app-shell">
+      <header class="header-shell"> 
+        <h1 class="header-title">Flash Card Generator</h1>
+        <h2 class="header-subtitle">Generate flashcards to help you study</h2>
+      </header>
+      <section class="section-fieldset-shell">
+        <fieldset class="section-fieldset">
+          <legend class="section-fieldset-legend">Enter Card Info</legend>
+          <div>
+            <textarea class="section-fieldset-question" name="question-input" id="question-input" placeholder="Enter your question."></textarea>
+            <textarea class="section-fieldset-answer" name="answer-input" id="answer-input" placeholder="Enter your answer."></textarea>
+          </div>
+          <div>
+            <button type="submit" id="submit-button" class="submit-button">Submit</button>
+            <button id="start-button">Start Studying</button>
+            <button id="shuffle-button">Shuffle</button>
+          </div>
+        </fieldset>
+      </section>
+      
+      <section class="section-flashcards-shell">
+        <div id="app-view"></div>
+      </section>
+
+    </div>
+    
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

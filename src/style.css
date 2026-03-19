@@ -1,0 +1,209 @@
+html {
+  background-color: black;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.app-shell {
+  width: 80vw;
+  height: 100vh;
+  margin: auto;
+  padding: 10px;
+  background-image: linear-gradient(
+    rgb(0, 50, 100),
+    rgb(0, 125, 250),
+    rgb(0, 125, 250),
+    rgb(0, 50, 100)
+    );
+  color: aliceblue;
+  overflow: scroll;
+}
+
+#app-view {
+  margin-top: 30px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.section-fieldset {
+  display: grid;
+  grid-template-rows: auto auto;
+  gap: 10px;
+  border-radius: 10px;
+  background-color: rgba(0, 50, 100, 0.5);
+
+}
+
+.section-fieldset > div:first-of-type {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.section-fieldset textarea {
+  width: 100%;
+  height: 100px;
+  box-sizing: border-box;
+  background-color: transparent;
+  border: 1px solid white;
+  border-radius: 10px;
+  padding: 10px;
+  color: white;
+}
+
+.section-fieldset > div:last-of-type {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-start;
+  flex-wrap: wrap; /* optional for smaller screens */
+}
+
+textarea::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+/* CARD SHELL */
+.card {
+  position: relative;
+  box-sizing: border-box;
+  width: 400px;
+  height: 250px;
+  margin: 10px;
+  perspective: 1000px;
+}
+
+/* FLIP WRAPPER */
+.card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.6s ease;
+  transform-style: preserve-3d;
+}
+
+/* FLIPPED STATE */
+.card.flipped .card-inner {
+  transform: rotateY(180deg);
+}
+
+/* BOTH SIDES */
+.card-face {
+  position: absolute;
+  inset: 0;
+  box-sizing: border-box;
+  border: 5px solid black;
+  border-radius: 10px;
+  background-image: linear-gradient(
+    aliceblue 55px,
+    red 55px,
+    aliceblue 56px,
+    aliceblue 80px,
+    blue 80px,
+    aliceblue 81px,
+    aliceblue 105px,
+    blue 105px,
+    aliceblue 106px,
+    aliceblue 130px,
+    blue 130px,
+    aliceblue 131px,
+    aliceblue 155px,
+    blue 155px,
+    aliceblue 156px,
+    aliceblue 180px,
+    blue 180px,
+    aliceblue 181px,
+    aliceblue 205px,
+    blue 205px,
+    aliceblue 206px
+  );
+  box-shadow: 0 10px 10px 0 black;
+  padding: 10px 20px 50px 20px;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  overflow: hidden;
+}
+
+/* BACK SIDE */
+.card-back {
+  transform: rotateY(180deg);
+}
+
+/* FACE CONTENT */
+.card-title {
+  margin: 0 0 12px 0;
+  font-size: 3em;
+  color: black;
+}
+
+.card-text {
+  margin: 0;
+  line-height: 25px;
+  color: black;
+  font-size: 1rem;
+}
+
+/* BUTTONS */
+button {
+  background-color: rgba(0, 100, 200, 0.5);
+  color: aliceblue;
+  border-radius: 5px;
+  border: 1px solid aliceblue;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: rgba(100, 100, 200, 0.5);
+}
+
+button:active {
+  background-color: rgba(255, 255, 255, 0.5);
+  color: blue;
+}
+
+.button-flip {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  z-index: 3;
+}
+
+.button-ghost {
+  position: absolute;
+  right: 10px;
+  top: 10px;
+  z-index: 3;
+}
+
+.study-shell {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.study-card {
+  margin-top: 10px;
+}
+
+.study-nav {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+.button-prev,
+.button-next,
+.button-back {
+  position: static;
+}
+
+.empty-message {
+  color: aliceblue;
+  font-size: 1.25rem;
+  margin-top: 20px;
+}
